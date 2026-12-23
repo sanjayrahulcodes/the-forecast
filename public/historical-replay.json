@@ -1,0 +1,745 @@
+{
+  "features": [
+    "nominations",
+    "directing",
+    "editing",
+    "writing",
+    "acting"
+  ],
+  "years": [
+    {
+      "year": 2021,
+      "train_from": 1997,
+      "train_through": 2020,
+      "training_ceremonies": 24,
+      "weights": [
+        0.14538273082494294,
+        0.392696962129953,
+        1.0258508078219675,
+        0.5899103447154267,
+        0.23986136053341303
+      ],
+      "ballot": [
+        {
+          "film": "The Father",
+          "id": "tt10272386",
+          "x": [
+            6,
+            0,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "film": "Mank",
+          "id": "tt10618286",
+          "x": [
+            10,
+            1,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "film": "Minari",
+          "id": "tt10633456",
+          "x": [
+            6,
+            1,
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "film": "The Trial of the Chicago 7",
+          "id": "tt1070874",
+          "x": [
+            6,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "film": "Sound of Metal",
+          "id": "tt5363618",
+          "x": [
+            6,
+            0,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "film": "Promising Young Woman",
+          "id": "tt9620292",
+          "x": [
+            5,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "film": "Nomadland",
+          "id": "tt9770150",
+          "x": [
+            6,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "film": "Judas and the Black Messiah",
+          "id": "tt9784798",
+          "x": [
+            6,
+            0,
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "actual_id": "tt9770150"
+    },
+    {
+      "year": 2022,
+      "train_from": 1997,
+      "train_through": 2021,
+      "training_ceremonies": 25,
+      "weights": [
+        0.14238442454391886,
+        0.49669179908229427,
+        1.058724095842118,
+        0.6269948221619382,
+        0.2226692239234606
+      ],
+      "ballot": [
+        {
+          "film": "The Power of the Dog",
+          "id": "tt10293406",
+          "x": [
+            12,
+            1,
+            1,
+            1,
+            4
+          ]
+        },
+        {
+          "film": "CODA",
+          "id": "tt10366460",
+          "x": [
+            3,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "film": "Licorice Pizza",
+          "id": "tt11271038",
+          "x": [
+            3,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "film": "Don't Look Up",
+          "id": "tt11286314",
+          "x": [
+            4,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "film": "Dune",
+          "id": "tt1160419",
+          "x": [
+            10,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "film": "Belfast",
+          "id": "tt12789558",
+          "x": [
+            7,
+            1,
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "film": "Drive My Car",
+          "id": "tt14039582",
+          "x": [
+            4,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "film": "West Side Story",
+          "id": "tt3581652",
+          "x": [
+            7,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "film": "Nightmare Alley",
+          "id": "tt7740496",
+          "x": [
+            4,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "film": "King Richard",
+          "id": "tt9620288",
+          "x": [
+            6,
+            0,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "actual_id": "tt10366460"
+    },
+    {
+      "year": 2023,
+      "train_from": 1997,
+      "train_through": 2022,
+      "training_ceremonies": 26,
+      "weights": [
+        0.12281455946154794,
+        0.41578084569611384,
+        0.9374791672997972,
+        0.6497936786074114,
+        0.18216620491490573
+      ],
+      "ballot": [
+        {
+          "film": "All Quiet on the Western Front",
+          "id": "tt1016150",
+          "x": [
+            9,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "film": "The Banshees of Inisherin",
+          "id": "tt11813216",
+          "x": [
+            9,
+            1,
+            1,
+            1,
+            4
+          ]
+        },
+        {
+          "film": "Women Talking",
+          "id": "tt13669038",
+          "x": [
+            2,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "film": "The Fabelmans",
+          "id": "tt14208870",
+          "x": [
+            7,
+            1,
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "film": "T\u00e1r",
+          "id": "tt14444726",
+          "x": [
+            6,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "film": "Avatar: The Way of Water",
+          "id": "tt1630029",
+          "x": [
+            4,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "film": "Top Gun: Maverick",
+          "id": "tt1745960",
+          "x": [
+            6,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "film": "Elvis",
+          "id": "tt3704428",
+          "x": [
+            8,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "film": "Everything Everywhere All at Once",
+          "id": "tt6710474",
+          "x": [
+            11,
+            1,
+            1,
+            1,
+            4
+          ]
+        },
+        {
+          "film": "Triangle of Sadness",
+          "id": "tt7322224",
+          "x": [
+            3,
+            1,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "actual_id": "tt6710474"
+    },
+    {
+      "year": 2024,
+      "train_from": 1997,
+      "train_through": 2023,
+      "training_ceremonies": 27,
+      "weights": [
+        0.1294126719286987,
+        0.4229100917966164,
+        0.951307807056946,
+        0.6571220461840395,
+        0.20568434429340088
+      ],
+      "ballot": [
+        {
+          "film": "Past Lives",
+          "id": "tt13238346",
+          "x": [
+            2,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "film": "Poor Things",
+          "id": "tt14230458",
+          "x": [
+            11,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "film": "The Holdovers",
+          "id": "tt14849194",
+          "x": [
+            5,
+            0,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "film": "Barbie",
+          "id": "tt1517268",
+          "x": [
+            8,
+            0,
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "film": "Oppenheimer",
+          "id": "tt15398776",
+          "x": [
+            13,
+            1,
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "film": "Anatomy of a Fall",
+          "id": "tt17009710",
+          "x": [
+            5,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "film": "American Fiction",
+          "id": "tt23561236",
+          "x": [
+            5,
+            0,
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "film": "Maestro",
+          "id": "tt5535276",
+          "x": [
+            7,
+            0,
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "film": "Killers of the Flower Moon",
+          "id": "tt5537002",
+          "x": [
+            10,
+            1,
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "film": "The Zone of Interest",
+          "id": "tt7160372",
+          "x": [
+            5,
+            1,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "actual_id": "tt15398776"
+    },
+    {
+      "year": 2025,
+      "train_from": 1997,
+      "train_through": 2024,
+      "training_ceremonies": 28,
+      "weights": [
+        0.13910296336678835,
+        0.42978227023450744,
+        0.959023978167153,
+        0.6940672130675075,
+        0.21977836570115022
+      ],
+      "ballot": [
+        {
+          "film": "A Complete Unknown",
+          "id": "tt11563598",
+          "x": [
+            8,
+            1,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "film": "Wicked",
+          "id": "tt1262426",
+          "x": [
+            10,
+            0,
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "film": "I'm Still Here",
+          "id": "tt14961016",
+          "x": [
+            3,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "film": "Dune: Part Two",
+          "id": "tt15239678",
+          "x": [
+            5,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "film": "The Substance",
+          "id": "tt17526714",
+          "x": [
+            5,
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "film": "Conclave",
+          "id": "tt20215234",
+          "x": [
+            8,
+            0,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "film": "Emilia P\u00e9rez",
+          "id": "tt20221436",
+          "x": [
+            13,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "film": "Nickel Boys",
+          "id": "tt23055660",
+          "x": [
+            2,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "film": "Anora",
+          "id": "tt28607951",
+          "x": [
+            6,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "film": "The Brutalist",
+          "id": "tt8999762",
+          "x": [
+            10,
+            1,
+            1,
+            1,
+            3
+          ]
+        }
+      ],
+      "actual_id": "tt28607951"
+    },
+    {
+      "year": 2026,
+      "train_from": 1997,
+      "train_through": 2025,
+      "training_ceremonies": 29,
+      "weights": [
+        0.11844654863498517,
+        0.49576021173077983,
+        1.0056823494850955,
+        0.7009336818057068,
+        0.22244989430255818
+      ],
+      "ballot": [
+        {
+          "film": "Bugonia",
+          "id": "tt12300742",
+          "x": [
+            4,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "film": "Frankenstein",
+          "id": "tt1312221",
+          "x": [
+            9,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "film": "Hamnet",
+          "id": "tt14905854",
+          "x": [
+            8,
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "film": "F1",
+          "id": "tt16311594",
+          "x": [
+            4,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "film": "Sentimental Value",
+          "id": "tt27714581",
+          "x": [
+            9,
+            1,
+            1,
+            1,
+            4
+          ]
+        },
+        {
+          "film": "The Secret Agent",
+          "id": "tt27847051",
+          "x": [
+            4,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "film": "Train Dreams",
+          "id": "tt29768334",
+          "x": [
+            4,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "film": "One Battle after Another",
+          "id": "tt30144839",
+          "x": [
+            13,
+            1,
+            1,
+            1,
+            4
+          ]
+        },
+        {
+          "film": "Sinners",
+          "id": "tt31193180",
+          "x": [
+            16,
+            1,
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "film": "Marty Supreme",
+          "id": "tt32916440",
+          "x": [
+            9,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "actual_id": "tt30144839"
+    }
+  ]
+}

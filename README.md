@@ -35,3 +35,9 @@ See DATA_DICTIONARY.md and SOURCE_AUDIT.md for provenance and limitations. Poste
 
 ## Status
 Research demo complete for the current retrospective experiment. Official 2027 nominee forecast, independent precursor-feature validation, and eventual result scoring are pending. No endorsement by the Academy or Festival de Cannes.
+
+## Historical replay
+Select a held-out ceremony (2021–2026), click Predict, and inspect the score, softmax ranking and actual result. The exported weights are fitted only on ceremonies prior to the selected year; the browser performs genuine inference and checks the winner only after computing the ranking. It does not retrain on click. Reproduce via python export_historical_replay.py with the documented historical source dataset.
+
+## License
+Original project source code and documentation are MIT licensed. Third-party data and assets retain their respective licenses and notices; no rights to third-party imagery are implied.
