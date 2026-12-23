@@ -2,6 +2,8 @@
 
 **A project by Sanjay Rahul Mogilipuri.** Independent applied machine learning and probability research using Academy Award nominations to forecast Best Picture. This is a research prototype, not an official Academy or Cannes site.
 
+**Live demo:** https://the-forecast-public.vercel.app/
+
 ## Research question
 
 How well can information available before an Academy Awards ceremony distinguish the Best Picture winner from the other official nominees? The 2027 ballot opens only after the ten official nominees are announced on January 21, 2027. No final 2027 forecast has been published.
