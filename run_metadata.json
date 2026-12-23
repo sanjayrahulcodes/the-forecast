@@ -1,0 +1,7 @@
+{
+  "selected_model": "logistic",
+  "input_sha256": {
+    "awards-db.csv": "e64bb0eb8bcaceb9284a947b5f66df6bbee6a4d9cc1169af031407901c964eb0",
+    "oscars.csv": "3b1d39eedad7303468b83323f51bd1069289a2710ff9873efc4b4298ae1bba78"
+  }
+}

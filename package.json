@@ -1,0 +1,23 @@
+{
+  "name": "oscar-predictor",
+  "version": "1.0.0",
+  "description": "Independent Best Picture nominee-set research and interactive model evaluation.",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run build && node --test test_server.cjs",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

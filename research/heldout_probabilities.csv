@@ -1,0 +1,523 @@
+year,Film,FilmId,winner,probability,model
+2021,The Father,tt10272386,0,0.125,uniform
+2021,Mank,tt10618286,0,0.125,uniform
+2021,Minari,tt10633456,0,0.125,uniform
+2021,The Trial of the Chicago 7,tt1070874,0,0.125,uniform
+2021,Sound of Metal,tt5363618,0,0.125,uniform
+2021,Promising Young Woman,tt9620292,0,0.125,uniform
+2021,Nomadland,tt9770150,1,0.125,uniform
+2021,Judas and the Black Messiah,tt9784798,0,0.125,uniform
+2022,The Power of the Dog,tt10293406,0,0.1,uniform
+2022,CODA,tt10366460,1,0.1,uniform
+2022,Licorice Pizza,tt11271038,0,0.1,uniform
+2022,Don't Look Up,tt11286314,0,0.1,uniform
+2022,Dune,tt1160419,0,0.1,uniform
+2022,Belfast,tt12789558,0,0.1,uniform
+2022,Drive My Car,tt14039582,0,0.1,uniform
+2022,West Side Story,tt3581652,0,0.1,uniform
+2022,Nightmare Alley,tt7740496,0,0.1,uniform
+2022,King Richard,tt9620288,0,0.1,uniform
+2023,All Quiet on the Western Front,tt1016150,0,0.1,uniform
+2023,The Banshees of Inisherin,tt11813216,0,0.1,uniform
+2023,Women Talking,tt13669038,0,0.1,uniform
+2023,The Fabelmans,tt14208870,0,0.1,uniform
+2023,Tár,tt14444726,0,0.1,uniform
+2023,Avatar: The Way of Water,tt1630029,0,0.1,uniform
+2023,Top Gun: Maverick,tt1745960,0,0.1,uniform
+2023,Elvis,tt3704428,0,0.1,uniform
+2023,Everything Everywhere All at Once,tt6710474,1,0.1,uniform
+2023,Triangle of Sadness,tt7322224,0,0.1,uniform
+2024,Past Lives,tt13238346,0,0.1,uniform
+2024,Poor Things,tt14230458,0,0.1,uniform
+2024,The Holdovers,tt14849194,0,0.1,uniform
+2024,Barbie,tt1517268,0,0.1,uniform
+2024,Oppenheimer,tt15398776,1,0.1,uniform
+2024,Anatomy of a Fall,tt17009710,0,0.1,uniform
+2024,American Fiction,tt23561236,0,0.1,uniform
+2024,Maestro,tt5535276,0,0.1,uniform
+2024,Killers of the Flower Moon,tt5537002,0,0.1,uniform
+2024,The Zone of Interest,tt7160372,0,0.1,uniform
+2025,A Complete Unknown,tt11563598,0,0.1,uniform
+2025,Wicked,tt1262426,0,0.1,uniform
+2025,I'm Still Here,tt14961016,0,0.1,uniform
+2025,Dune: Part Two,tt15239678,0,0.1,uniform
+2025,The Substance,tt17526714,0,0.1,uniform
+2025,Conclave,tt20215234,0,0.1,uniform
+2025,Emilia Pérez,tt20221436,0,0.1,uniform
+2025,Nickel Boys,tt23055660,0,0.1,uniform
+2025,Anora,tt28607951,1,0.1,uniform
+2025,The Brutalist,tt8999762,0,0.1,uniform
+2026,Bugonia,tt12300742,0,0.1,uniform
+2026,Frankenstein,tt1312221,0,0.1,uniform
+2026,Hamnet,tt14905854,0,0.1,uniform
+2026,F1,tt16311594,0,0.1,uniform
+2026,Sentimental Value,tt27714581,0,0.1,uniform
+2026,The Secret Agent,tt27847051,0,0.1,uniform
+2026,Train Dreams,tt29768334,0,0.1,uniform
+2026,One Battle after Another,tt30144839,1,0.1,uniform
+2026,Sinners,tt31193180,0,0.1,uniform
+2026,Marty Supreme,tt32916440,0,0.1,uniform
+2021,The Father,tt10272386,0,0.10817361071257095,nomination_count
+2021,Mank,tt10618286,0,0.2644483061782739,nomination_count
+2021,Minari,tt10633456,0,0.10817361071257095,nomination_count
+2021,The Trial of the Chicago 7,tt1070874,0,0.10817361071257095,nomination_count
+2021,Sound of Metal,tt5363618,0,0.10817361071257095,nomination_count
+2021,Promising Young Woman,tt9620292,0,0.08651002954630051,nomination_count
+2021,Nomadland,tt9770150,1,0.10817361071257095,nomination_count
+2021,Judas and the Black Messiah,tt9784798,0,0.10817361071257095,nomination_count
+2022,The Power of the Dog,tt10293406,0,0.2985150454321684,nomination_count
+2022,CODA,tt10366460,1,0.04065974215540857,nomination_count
+2022,Licorice Pizza,tt11271038,0,0.04065974215540857,nomination_count
+2022,Don't Look Up,tt11286314,0,0.050741674904742746,nomination_count
+2022,Dune,tt1160419,0,0.19167517492560068,nomination_count
+2022,Belfast,tt12789558,0,0.09862007611731256,nomination_count
+2022,Drive My Car,tt14039582,0,0.050741674904742746,nomination_count
+2022,West Side Story,tt3581652,0,0.09862007611731256,nomination_count
+2022,Nightmare Alley,tt7740496,0,0.050741674904742746,nomination_count
+2022,King Richard,tt9620288,0,0.07902511838256054,nomination_count
+2023,All Quiet on the Western Front,tt1016150,0,0.14285204156560624,nomination_count
+2023,The Banshees of Inisherin,tt11813216,0,0.14285204156560624,nomination_count
+2023,Women Talking,tt13669038,0,0.035418129889584496,nomination_count
+2023,The Fabelmans,tt14208870,0,0.09590483476475664,nomination_count
+2023,Tár,tt14444726,0,0.07858099550847553,nomination_count
+2023,Avatar: The Way of Water,tt1630029,0,0.05275596559415858,nomination_count
+2023,Top Gun: Maverick,tt1745960,0,0.07858099550847553,nomination_count
+2023,Elvis,tt3704428,0,0.1170478596222828,nomination_count
+2023,Everything Everywhere All at Once,tt6710474,1,0.21278078242371154,nomination_count
+2023,Triangle of Sadness,tt7322224,0,0.04322635355734229,nomination_count
+2024,Past Lives,tt13238346,0,0.026785409985406163,nomination_count
+2024,Poor Things,tt14230458,0,0.17954335493409976,nomination_count
+2024,The Holdovers,tt14849194,0,0.05050355823883381,nomination_count
+2024,Barbie,tt1517268,0,0.09522383253319475,nomination_count
+2024,Oppenheimer,tt15398776,1,0.2740218047448922,nomination_count
+2024,Anatomy of a Fall,tt17009710,0,0.05050355823883381,nomination_count
+2024,American Fiction,tt23561236,0,0.05050355823883381,nomination_count
+2024,Maestro,tt5535276,0,0.07707930031564549,nomination_count
+2024,Killers of the Flower Moon,tt5537002,0,0.14533206453142647,nomination_count
+2024,The Zone of Interest,tt7160372,0,0.05050355823883381,nomination_count
+2025,A Complete Unknown,tt11563598,0,0.09576673563324965,nomination_count
+2025,Wicked,tt1262426,0,0.14988074835813306,nomination_count
+2025,I'm Still Here,tt14961016,0,0.03125264378543407,nomination_count
+2025,Dune: Part Two,tt15239678,0,0.04891228261835728,nomination_count
+2025,The Substance,tt17526714,0,0.04891228261835728,nomination_count
+2025,Conclave,tt20215234,0,0.09576673563324965,nomination_count
+2025,Emilia Pérez,tt20221436,0,0.29345573823495796,nomination_count
+2025,Nickel Boys,tt23055660,0,0.02498165333837929,nomination_count
+2025,Anora,tt28607951,1,0.06119043142174877,nomination_count
+2025,The Brutalist,tt8999762,0,0.14988074835813306,nomination_count
+2026,Bugonia,tt12300742,0,0.02936284713336034,nomination_count
+2026,Frankenstein,tt1312221,0,0.08410053156845847,nomination_count
+2026,Hamnet,tt14905854,0,0.06813945027062118,nomination_count
+2026,F1,tt16311594,0,0.02936284713336034,nomination_count
+2026,Sentimental Value,tt27714581,0,0.08410053156845847,nomination_count
+2026,The Secret Agent,tt27847051,0,0.02936284713336034,nomination_count
+2026,Train Dreams,tt29768334,0,0.02936284713336034,nomination_count
+2026,One Battle after Another,tt30144839,1,0.1951637715005862,nomination_count
+2026,Sinners,tt31193180,0,0.36694379498997576,nomination_count
+2026,Marty Supreme,tt32916440,0,0.08410053156845847,nomination_count
+2021,The Father,tt10272386,0,0.15685679850562756,academy_multi
+2021,Mank,tt10618286,0,0.08258268307825978,academy_multi
+2021,Minari,tt10633456,0,0.08327758555573257,academy_multi
+2021,The Trial of the Chicago 7,tt1070874,0,0.12340503552460524,academy_multi
+2021,Sound of Metal,tt5363618,0,0.15685679850562756,academy_multi
+2021,Promising Young Woman,tt9620292,0,0.15803019912472446,academy_multi
+2021,Nomadland,tt9770150,1,0.1827590976418903,academy_multi
+2021,Judas and the Black Messiah,tt9784798,0,0.056231802063532205,academy_multi
+2022,The Power of the Dog,tt10293406,0,0.5816244634373171,academy_multi
+2022,CODA,tt10366460,1,0.01747797645445042,academy_multi
+2022,Licorice Pizza,tt11271038,0,0.022987812293729183,academy_multi
+2022,Don't Look Up,tt11286314,0,0.04649667927086605,academy_multi
+2022,Dune,tt1160419,0,0.10925531074986765,academy_multi
+2022,Belfast,tt12789558,0,0.06342387204378279,academy_multi
+2022,Drive My Car,tt14039582,0,0.02650540301990862,academy_multi
+2022,West Side Story,tt3581652,0,0.027117418626326734,academy_multi
+2022,Nightmare Alley,tt7740496,0,0.008616353596309892,academy_multi
+2022,King Richard,tt9620288,0,0.09649471050744125,academy_multi
+2023,All Quiet on the Western Front,tt1016150,0,0.034717158219049145,academy_multi
+2023,The Banshees of Inisherin,tt11813216,0,0.2784278252732897,academy_multi
+2023,Women Talking,tt13669038,0,0.014695364761039187,academy_multi
+2023,The Fabelmans,tt14208870,0,0.05924717944127883,academy_multi
+2023,Tár,tt14444726,0,0.11152140855407465,academy_multi
+2023,Avatar: The Way of Water,tt1630029,0,0.00980965948531271,academy_multi
+2023,Top Gun: Maverick,tt1745960,0,0.06133002497296448,academy_multi
+2023,Elvis,tt3704428,0,0.049120240109930755,academy_multi
+2023,Everything Everywhere All at Once,tt6710474,1,0.35594918770218,academy_multi
+2023,Triangle of Sadness,tt7322224,0,0.025181951480880125,academy_multi
+2024,Past Lives,tt13238346,0,0.012080072035011356,academy_multi
+2024,Poor Things,tt14230458,0,0.23087069466728893,academy_multi
+2024,The Holdovers,tt14849194,0,0.06957961712723204,academy_multi
+2024,Barbie,tt1517268,0,0.03962268769565964,academy_multi
+2024,Oppenheimer,tt15398776,1,0.36736925204518467,academy_multi
+2024,Anatomy of a Fall,tt17009710,0,0.08646134319641884,academy_multi
+2024,American Fiction,tt23561236,0,0.02687412317918982,academy_multi
+2024,Maestro,tt5535276,0,0.03481294164096041,academy_multi
+2024,Killers of the Flower Moon,tt5537002,0,0.10514318336636647,academy_multi
+2024,The Zone of Interest,tt7160372,0,0.027186085046687784,academy_multi
+2025,A Complete Unknown,tt11563598,0,0.07531289830707072,academy_multi
+2025,Wicked,tt1262426,0,0.06771132637034037,academy_multi
+2025,I'm Still Here,tt14961016,0,0.007867421568503756,academy_multi
+2025,Dune: Part Two,tt15239678,0,0.008340790048247514,academy_multi
+2025,The Substance,tt17526714,0,0.03196961085781096,academy_multi
+2025,Conclave,tt20215234,0,0.10262840585745582,academy_multi
+2025,Emilia Pérez,tt20221436,0,0.3162116733456226,academy_multi
+2025,Nickel Boys,tt23055660,0,0.011000230915067405,academy_multi
+2025,Anora,tt28607951,1,0.11942530320278258,academy_multi
+2025,The Brutalist,tt8999762,0,0.2595323395270981,academy_multi
+2026,Bugonia,tt12300742,0,0.011604794307072409,academy_multi
+2026,Frankenstein,tt1312221,0,0.0209817090011051,academy_multi
+2026,Hamnet,tt14905854,0,0.030598920217654667,academy_multi
+2026,F1,tt16311594,0,0.012600255461033405,academy_multi
+2026,Sentimental Value,tt27714581,0,0.183541959294061,academy_multi
+2026,The Secret Agent,tt27847051,0,0.005757392223728481,academy_multi
+2026,Train Dreams,tt29768334,0,0.009290277477231707,academy_multi
+2026,One Battle after Another,tt30144839,1,0.2947800534996473,academy_multi
+2026,Sinners,tt31193180,0,0.3366753956488997,academy_multi
+2026,Marty Supreme,tt32916440,0,0.09416924286956643,academy_multi
+2021,The Father,tt10272386,0,0.15129979927680987,without_nominations
+2021,Mank,tt10618286,0,0.04899996512548725,without_nominations
+2021,Minari,tt10633456,0,0.08253411052007319,without_nominations
+2021,The Trial of the Chicago 7,tt1070874,0,0.11122912373657934,without_nominations
+2021,Sound of Metal,tt5363618,0,0.15129979927680987,without_nominations
+2021,Promising Young Woman,tt9620292,0,0.2049190298496344,without_nominations
+2021,Nomadland,tt9770150,1,0.2049190298496344,without_nominations
+2021,Judas and the Black Messiah,tt9784798,0,0.0447991423649721,without_nominations
+2022,The Power of the Dog,tt10293406,0,0.47999181067484137,without_nominations
+2022,CODA,tt10366460,1,0.02879301041916155,without_nominations
+2022,Licorice Pizza,tt11271038,0,0.04315308658432137,without_nominations
+2022,Don't Look Up,tt11286314,0,0.07416803335325749,without_nominations
+2022,Dune,tt1160419,0,0.07416803335325749,without_nominations
+2022,Belfast,tt12789558,0,0.07746914704969066,without_nominations
+2022,Drive My Car,tt14039582,0,0.04315308658432137,without_nominations
+2022,West Side Story,tt3581652,0,0.03350373484274888,without_nominations
+2022,Nightmare Alley,tt7740496,0,0.01245235584934643,without_nominations
+2022,King Richard,tt9620288,0,0.13314770128905315,without_nominations
+2023,All Quiet on the Western Front,tt1016150,0,0.020232898956449218,without_nominations
+2023,The Banshees of Inisherin,tt11813216,0,0.3015732304588125,without_nominations
+2023,Women Talking,tt13669038,0,0.020232898956449218,without_nominations
+2023,The Fabelmans,tt14208870,0,0.06033395798219238,without_nominations
+2023,Tár,tt14444726,0,0.14281758397316974,without_nominations
+2023,Avatar: The Way of Water,tt1630029,0,0.011261082307960744,without_nominations
+2023,Top Gun: Maverick,tt1745960,0,0.0614443112091721,without_nominations
+2023,Elvis,tt3704428,0,0.04387401732018001,without_nominations
+2023,Everything Everywhere All at Once,tt6710474,1,0.30157323045881224,without_nominations
+2023,Triangle of Sadness,tt7322224,0,0.03665678837680142,without_nominations
+2024,Past Lives,tt13238346,0,0.020154663101182354,without_nominations
+2024,Poor Things,tt14230458,0,0.20041235968505122,without_nominations
+2024,The Holdovers,tt14849194,0,0.10912055793976962,without_nominations
+2024,Barbie,tt1517268,0,0.03511794881952763,without_nominations
+2024,Oppenheimer,tt15398776,1,0.2645460618302303,without_nominations
+2024,Anatomy of a Fall,tt17009710,0,0.15182654255615394,without_nominations
+2024,American Fiction,tt23561236,0,0.03511794881952763,without_nominations
+2024,Maestro,tt5535276,0,0.03511794881952763,without_nominations
+2024,Killers of the Flower Moon,tt5537002,0,0.11156962918895114,without_nominations
+2024,The Zone of Interest,tt7160372,0,0.03701633924007882,without_nominations
+2025,A Complete Unknown,tt11563598,0,0.08452665534421135,without_nominations
+2025,Wicked,tt1262426,0,0.05696783726393018,without_nominations
+2025,I'm Still Here,tt14961016,0,0.01324201277468914,without_nominations
+2025,Dune: Part Two,tt15239678,0,0.009786643083610436,without_nominations
+2025,The Substance,tt17526714,0,0.0461692882608705,without_nominations
+2025,Conclave,tt20215234,0,0.10523340864556192,without_nominations
+2025,Emilia Pérez,tt20221436,0,0.19862271279967822,without_nominations
+2025,Nickel Boys,tt23055660,0,0.018078302781873747,without_nominations
+2025,Anora,tt28607951,1,0.19862271279967822,without_nominations
+2025,The Brutalist,tt8999762,0,0.26875042624589573,without_nominations
+2026,Bugonia,tt12300742,0,0.018206192546409896,without_nominations
+2026,Frankenstein,tt1312221,0,0.018206192546409896,without_nominations
+2026,Hamnet,tt14905854,0,0.03549944999829953,without_nominations
+2026,F1,tt16311594,0,0.02343883583433819,without_nominations
+2026,Sentimental Value,tt27714581,0,0.2789857058718314,without_nominations
+2026,The Secret Agent,tt27847051,0,0.009664895752865846,without_nominations
+2026,Train Dreams,tt29768334,0,0.013569497498964257,without_nominations
+2026,One Battle after Another,tt30144839,1,0.2789857058718314,without_nominations
+2026,Sinners,tt31193180,0,0.20793451615017125,without_nominations
+2026,Marty Supreme,tt32916440,0,0.11550900792887885,without_nominations
+2021,The Father,tt10272386,0,0.18940637345983602,without_directing
+2021,Mank,tt10618286,0,0.06872520594285214,without_directing
+2021,Minari,tt10633456,0,0.06569838027470462,without_directing
+2021,The Trial of the Chicago 7,tt1070874,0,0.14769409639579545,without_directing
+2021,Sound of Metal,tt5363618,0,0.18940637345983602,without_directing
+2021,Promising Young Woman,tt9620292,0,0.12567709379647637,without_directing
+2021,Nomadland,tt9770150,1,0.14769409639579545,without_directing
+2021,Judas and the Black Messiah,tt9784798,0,0.06569838027470462,without_directing
+2022,The Power of the Dog,tt10293406,0,0.5295803100561702,without_directing
+2022,CODA,tt10366460,1,0.02049083529254528,without_directing
+2022,Licorice Pizza,tt11271038,0,0.016256278566786835,without_directing
+2022,Don't Look Up,tt11286314,0,0.057046086767389946,without_directing
+2022,Dune,tt1160419,0,0.15149201687040303,without_directing
+2022,Belfast,tt12789558,0,0.04953066038542359,without_directing
+2022,Drive My Car,tt14039582,0,0.019130006354232468,without_directing
+2022,West Side Story,tt3581652,0,0.020822909967936683,without_directing
+2022,Nightmare Alley,tt7740496,0,0.01013726843926942,without_directing
+2022,King Richard,tt9620288,0,0.12551362729984203,without_directing
+2023,All Quiet on the Western Front,tt1016150,0,0.046278078278233596,without_directing
+2023,The Banshees of Inisherin,tt11813216,0,0.2628442226588457,without_directing
+2023,Women Talking,tt13669038,0,0.017272294750672965,without_directing
+2023,The Fabelmans,tt14208870,0,0.0514508544138891,without_directing
+2023,Tár,tt14444726,0,0.09633713255186893,without_directing
+2023,Avatar: The Way of Water,tt1630029,0,0.011894485217835937,without_directing
+2023,Top Gun: Maverick,tt1745960,0,0.0793667524532947,without_directing
+2023,Elvis,tt3704428,0,0.06634211699185254,without_directing
+2023,Everything Everywhere All at Once,tt6710474,1,0.34833039443159264,without_directing
+2023,Triangle of Sadness,tt7322224,0,0.019883668251914215,without_directing
+2024,Past Lives,tt13238346,0,0.013889379248181196,without_directing
+2024,Poor Things,tt14230458,0,0.21592787779623807,without_directing
+2024,The Holdovers,tt14849194,0,0.08916954218574956,without_directing
+2024,Barbie,tt1517268,0,0.05222818827877599,without_directing
+2024,Oppenheimer,tt15398776,1,0.36133032813357624,without_directing
+2024,Anatomy of a Fall,tt17009710,0,0.07155690768185716,without_directing
+2024,American Fiction,tt23561236,0,0.03356285303813218,without_directing
+2024,Maestro,tt5535276,0,0.0450702116776194,without_directing
+2024,Killers of the Flower Moon,tt5537002,0,0.09565102156158448,without_directing
+2024,The Zone of Interest,tt7160372,0,0.021613690398285118,without_directing
+2025,A Complete Unknown,tt11563598,0,0.06505455065837346,without_directing
+2025,Wicked,tt1262426,0,0.09419783926905002,without_directing
+2025,I'm Still Here,tt14961016,0,0.009201532468630022,without_directing
+2025,Dune: Part Two,tt15239678,0,0.009978897600821171,without_directing
+2025,The Substance,tt17526714,0,0.02539884526097436,without_directing
+2025,Conclave,tt20215234,0,0.1384626825534733,without_directing
+2025,Emilia Pérez,tt20221436,0,0.30437589283330657,without_directing
+2025,Nickel Boys,tt23055660,0,0.012530224847201012,without_directing
+2025,Anora,tt28607951,1,0.10104195414018917,without_directing
+2025,The Brutalist,tt8999762,0,0.23975758036798095,without_directing
+2026,Bugonia,tt12300742,0,0.014504566211045046,without_directing
+2026,Frankenstein,tt1312221,0,0.0291417726180701,without_directing
+2026,Hamnet,tt14905854,0,0.025346250408068316,without_directing
+2026,F1,tt16311594,0,0.015686314414354058,without_directing
+2026,Sentimental Value,tt27714581,0,0.16836354696394207,without_directing
+2026,The Secret Agent,tt27847051,0,0.007064444617135062,without_directing
+2026,Train Dreams,tt29768334,0,0.011420429633572373,without_directing
+2026,One Battle after Another,tt30144839,1,0.2942097377368714,without_directing
+2026,Sinners,tt31193180,0,0.3520800948151615,without_directing
+2026,Marty Supreme,tt32916440,0,0.0821828425817805,without_directing
+2021,The Father,tt10272386,0,0.10171387879590067,without_editing
+2021,Mank,tt10618286,0,0.1935021829887961,without_editing
+2021,Minari,tt10633456,0,0.1666955058909692,without_editing
+2021,The Trial of the Chicago 7,tt1070874,0,0.08373774324493945,without_editing
+2021,Sound of Metal,tt5363618,0,0.10171387879590067,without_editing
+2021,Promising Young Woman,tt9620292,0,0.11368791855103169,without_editing
+2021,Nomadland,tt9770150,1,0.13723501293656146,without_editing
+2021,Judas and the Black Messiah,tt9784798,0,0.10171387879590067,without_editing
+2022,The Power of the Dog,tt10293406,0,0.47819528919211635,without_editing
+2022,CODA,tt10366460,1,0.03007107472804594,without_editing
+2022,Licorice Pizza,tt11271038,0,0.04507848521229888,without_editing
+2022,Don't Look Up,tt11286314,0,0.03050143154749633,without_editing
+2022,Dune,tt1160419,0,0.09312875443395598,without_editing
+2022,Belfast,tt12789558,0,0.13377973747633198,without_editing
+2022,Drive My Car,tt14039582,0,0.05429542569093793,without_editing
+2022,West Side Story,tt3581652,0,0.05709608583671696,without_editing
+2022,Nightmare Alley,tt7740496,0,0.01545819835577756,without_editing
+2022,King Richard,tt9620288,0,0.062395517526321546,without_editing
+2023,All Quiet on the Western Front,tt1016150,0,0.07855948764238192,without_editing
+2023,The Banshees of Inisherin,tt11813216,0,0.224960388104603,without_editing
+2023,Women Talking,tt13669038,0,0.02447000982371475,without_editing
+2023,The Fabelmans,tt14208870,0,0.12068240260315072,without_editing
+2023,Tár,tt14444726,0,0.08839198671677427,without_editing
+2023,Avatar: The Way of Water,tt1630029,0,0.016905178214871707,without_editing
+2023,Top Gun: Maverick,tt1745960,0,0.0476540231550813,without_editing
+2023,Elvis,tt3704428,0,0.03804958082901851,without_editing
+2023,Everything Everywhere All at Once,tt6710474,1,0.3139342984270067,without_editing
+2023,Triangle of Sadness,tt7322224,0,0.046392644483397596,without_editing
+2024,Past Lives,tt13238346,0,0.018775954154503824,without_editing
+2024,Poor Things,tt14230458,0,0.20645962539359589,without_editing
+2024,The Holdovers,tt14849194,0,0.04486153897429877,without_editing
+2024,Barbie,tt1517268,0,0.075531098323081,without_editing
+2024,Oppenheimer,tt15398776,1,0.3480805978720711,without_editing
+2024,Anatomy of a Fall,tt17009710,0,0.061139461761170556,without_editing
+2024,American Fiction,tt23561236,0,0.04486153897429877,without_editing
+2024,Maestro,tt5535276,0,0.06349047691009839,without_editing
+2024,Killers of the Flower Moon,tt5537002,0,0.08547678837302133,without_editing
+2024,The Zone of Interest,tt7160372,0,0.05132291926386045,without_editing
+2025,A Complete Unknown,tt11563598,0,0.15125408912945157,without_editing
+2025,Wicked,tt1262426,0,0.05208979617882889,without_editing
+2025,I'm Still Here,tt14961016,0,0.011956711834379768,without_editing
+2025,Dune: Part Two,tt15239678,0,0.014271217084415888,without_editing
+2025,The Substance,tt17526714,0,0.05977566276332197,without_editing
+2025,Conclave,tt20215234,0,0.07567859041985746,without_editing
+2025,Emilia Pérez,tt20221436,0,0.3127661586529732,without_editing
+2025,Nickel Boys,tt23055660,0,0.01726342363657008,without_editing
+2025,Anora,tt28607951,1,0.08676379349289144,without_editing
+2025,The Brutalist,tt8999762,0,0.21818055680730994,without_editing
+2026,Bugonia,tt12300742,0,0.019084070413698286,without_editing
+2026,Frankenstein,tt1312221,0,0.04382964489250634,without_editing
+2026,Hamnet,tt14905854,0,0.06511421202312634,without_editing
+2026,F1,tt16311594,0,0.007484404480808083,without_editing
+2026,Sentimental Value,tt27714581,0,0.1364434498013707,without_editing
+2026,The Secret Agent,tt27847051,0,0.009061006070575785,without_editing
+2026,Train Dreams,tt29768334,0,0.015763470524555564,without_editing
+2026,One Battle after Another,tt30144839,1,0.26535681439808567,without_editing
+2026,Sinners,tt31193180,0,0.36096844503731584,without_editing
+2026,Marty Supreme,tt32916440,0,0.07689448235795719,without_editing
+2021,The Father,tt10272386,0,0.148553027228164,without_writing
+2021,Mank,tt10618286,0,0.13953412958231262,without_writing
+2021,Minari,tt10633456,0,0.07942917157720972,without_writing
+2021,The Trial of the Chicago 7,tt1070874,0,0.11325195980059187,without_writing
+2021,Sound of Metal,tt5363618,0,0.148553027228164,without_writing
+2021,Promising Young Woman,tt9620292,0,0.14771960629168127,without_writing
+2021,Nomadland,tt9770150,1,0.1700643349698916,without_writing
+2021,Judas and the Black Messiah,tt9784798,0,0.05289474332198486,without_writing
+2022,The Power of the Dog,tt10293406,0,0.5849609822480358,without_writing
+2022,CODA,tt10366460,1,0.016341313769983268,without_writing
+2022,Licorice Pizza,tt11271038,0,0.020962484344881512,without_writing
+2022,Don't Look Up,tt11286314,0,0.04254626388077174,without_writing
+2022,Dune,tt1160419,0,0.09629585725478329,without_writing
+2022,Belfast,tt12789558,0,0.06036512664633513,without_writing
+2022,Drive My Car,tt14039582,0,0.024019674271117137,without_writing
+2022,West Side Story,tt3581652,0,0.046704976564275406,without_writing
+2022,Nightmare Alley,tt7740496,0,0.01448733069796395,without_writing
+2022,King Richard,tt9620288,0,0.0933159903218527,without_writing
+2023,All Quiet on the Western Front,tt1016150,0,0.029188851548452802,without_writing
+2023,The Banshees of Inisherin,tt11813216,0,0.2764844121851421,without_writing
+2023,Women Talking,tt13669038,0,0.012870691233769877,without_writing
+2023,The Fabelmans,tt14208870,0,0.05437973356191875,without_writing
+2023,Tár,tt14444726,0,0.10162536552885715,without_writing
+2023,Avatar: The Way of Water,tt1630029,0,0.01626320724529244,without_writing
+2023,Top Gun: Maverick,tt1745960,0,0.05361237867506972,without_writing
+2023,Elvis,tt3704428,0,0.08413113519529669,without_writing
+2023,Everything Everywhere All at Once,tt6710474,1,0.349361445612333,without_writing
+2023,Triangle of Sadness,tt7322224,0,0.022082779213868125,without_writing
+2024,Past Lives,tt13238346,0,0.010440324872416128,without_writing
+2024,Poor Things,tt14230458,0,0.20863992121314734,without_writing
+2024,The Holdovers,tt14849194,0,0.06449899938186769,without_writing
+2024,Barbie,tt1517268,0,0.03531702763341223,without_writing
+2024,Oppenheimer,tt15398776,1,0.3392703617675931,without_writing
+2024,Anatomy of a Fall,tt17009710,0,0.07839758432329536,without_writing
+2024,American Fiction,tt23561236,0,0.02440756655245139,without_writing
+2024,Maestro,tt5535276,0,0.031224650849316485,without_writing
+2024,Killers of the Flower Moon,tt5537002,0,0.18446367459718155,without_writing
+2024,The Zone of Interest,tt7160372,0,0.023339888809319007,without_writing
+2025,A Complete Unknown,tt11563598,0,0.07120717842578586,without_writing
+2025,Wicked,tt1262426,0,0.1233302549616381,without_writing
+2025,I'm Still Here,tt14961016,0,0.014198369805267227,without_writing
+2025,Dune: Part Two,tt15239678,0,0.014330861694775349,without_writing
+2025,The Substance,tt17526714,0,0.02869177841287114,without_writing
+2025,Conclave,tt20215234,0,0.09461809819441294,without_writing
+2025,Emilia Pérez,tt20221436,0,0.2845354099843972,without_writing
+2025,Nickel Boys,tt23055660,0,0.009630064203521624,without_writing
+2025,Anora,tt28607951,1,0.11253882325583668,without_writing
+2025,The Brutalist,tt8999762,0,0.24691916106149353,without_writing
+2026,Bugonia,tt12300742,0,0.010765691783164841,without_writing
+2026,Frankenstein,tt1312221,0,0.018834159923119882,without_writing
+2026,Hamnet,tt14905854,0,0.02818879052002903,without_writing
+2026,F1,tt16311594,0,0.023125890558530406,without_writing
+2026,Sentimental Value,tt27714581,0,0.19099414245186516,without_writing
+2026,The Secret Agent,tt27847051,0,0.010765691783164841,without_writing
+2026,Train Dreams,tt29768334,0,0.008307405067873416,without_writing
+2026,One Battle after Another,tt30144839,1,0.2987744788839989,without_writing
+2026,Sinners,tt31193180,0,0.32248500815530695,without_writing
+2026,Marty Supreme,tt32916440,0,0.08775874087294691,without_writing
+2021,The Father,tt10272386,0,0.13659246963653865,without_acting
+2021,Mank,tt10618286,0,0.07474297626572203,without_acting
+2021,Minari,tt10633456,0,0.07863650995676144,without_acting
+2021,The Trial of the Chicago 7,tt1070874,0,0.13659246963653865,without_acting
+2021,Sound of Metal,tt5363618,0,0.13659246963653865,without_acting
+2021,Promising Young Woman,tt9620292,0,0.17693353419218236,without_acting
+2021,Nomadland,tt9770150,1,0.20835817259642536,without_acting
+2021,Judas and the Black Messiah,tt9784798,0,0.05155139807929272,without_acting
+2022,The Power of the Dog,tt10293406,0,0.4275378690937057,without_acting
+2022,CODA,tt10366460,1,0.02204704889529815,without_acting
+2022,Licorice Pizza,tt11271038,0,0.03693743076807043,without_acting
+2022,Don't Look Up,tt11286314,0,0.07093484513027047,without_acting
+2022,Dune,tt1160419,0,0.18529285937456652,without_acting
+2022,Belfast,tt12789558,0,0.07005934238295186,without_acting
+2022,Drive My Car,tt14039582,0,0.0433477467356548,without_acting
+2022,West Side Story,tt3581652,0,0.033703823951026064,without_acting
+2022,Nightmare Alley,tt7740496,0,0.012446963886320493,without_acting
+2022,King Richard,tt9620288,0,0.09769206978213552,without_acting
+2023,All Quiet on the Western Front,tt1016150,0,0.05695880790306806,without_acting
+2023,The Banshees of Inisherin,tt11813216,0,0.21868656531557631,without_acting
+2023,Women Talking,tt13669038,0,0.021479201849747203,without_acting
+2023,The Fabelmans,tt14208870,0,0.06722873428597992,without_acting
+2023,Tár,tt14444726,0,0.143980534450546,without_acting
+2023,Avatar: The Way of Water,tt1630029,0,0.013567408474045615,without_acting
+2023,Top Gun: Maverick,tt1745960,0,0.09232036713540019,without_acting
+2023,Elvis,tt3704428,0,0.05831446345919847,without_acting
+2023,Everything Everywhere All at Once,tt6710474,1,0.28895773105288747,without_acting
+2023,Triangle of Sadness,tt7322224,0,0.0385061860735509,without_acting
+2024,Past Lives,tt13238346,0,0.016139357968908325,without_acting
+2024,Poor Things,tt14230458,0,0.24735713500262327,without_acting
+2024,The Holdovers,tt14849194,0,0.06320594133027847,without_acting
+2024,Barbie,tt1517268,0,0.039612421506703396,without_acting
+2024,Oppenheimer,tt15398776,1,0.33366154352937466,without_acting
+2024,Anatomy of a Fall,tt17009710,0,0.10078114884482248,without_acting
+2024,American Fiction,tt23561236,0,0.025284759257544236,without_acting
+2024,Maestro,tt5535276,0,0.03410676551356152,without_acting
+2024,Killers of the Flower Moon,tt5537002,0,0.09953466827986815,without_acting
+2024,The Zone of Interest,tt7160372,0,0.040316258766315595,without_acting
+2025,A Complete Unknown,tt11563598,0,0.06400353796593826,without_acting
+2025,Wicked,tt1262426,0,0.06205940629687556,without_acting
+2025,I'm Still Here,tt14961016,0,0.007964737051403407,without_acting
+2025,Dune: Part Two,tt15239678,0,0.01100013712149649,without_acting
+2025,The Substance,tt17526714,0,0.03943337937107866,without_acting
+2025,Conclave,tt20215234,0,0.10022946997562628,without_acting
+2025,Emilia Pérez,tt20221436,0,0.3610883685534729,without_acting
+2025,Nickel Boys,tt23055660,0,0.01511724278490567,without_acting
+2025,Anora,tt28607951,1,0.11663266574423967,without_acting
+2025,The Brutalist,tt8999762,0,0.2224710551349633,without_acting
+2026,Bugonia,tt12300742,0,0.014805092695409229,without_acting
+2026,Frankenstein,tt1312221,0,0.02991694538749994,without_acting
+2026,Hamnet,tt14905854,0,0.044591189115231814,without_acting
+2026,F1,tt16311594,0,0.01741562396411735,without_acting
+2026,Sentimental Value,tt27714581,0,0.13553332434300183,without_acting
+2026,The Secret Agent,tt27847051,0,0.006595431673328915,without_acting
+2026,Train Dreams,tt29768334,0,0.014805092695409229,without_acting
+2026,One Battle after Another,tt30144839,1,0.23793097540001304,without_acting
+2026,Sinners,tt31193180,0,0.36287300038298664,without_acting
+2026,Marty Supreme,tt32916440,0,0.13553332434300183,without_acting
+2021,The Father,tt10272386,0,0.14771019737989444,neural_small
+2021,Mank,tt10618286,0,0.09355549988819913,neural_small
+2021,Minari,tt10633456,0,0.0941257708844383,neural_small
+2021,The Trial of the Chicago 7,tt1070874,0,0.12337595567134874,neural_small
+2021,Sound of Metal,tt5363618,0,0.14771019737989444,neural_small
+2021,Promising Young Woman,tt9620292,0,0.15245345227726934,neural_small
+2021,Nomadland,tt9770150,1,0.17167216891111867,neural_small
+2021,Judas and the Black Messiah,tt9784798,0,0.06939675760783705,neural_small
+2022,The Power of the Dog,tt10293406,0,0.37597924468318644,neural_small
+2022,CODA,tt10366460,1,0.03741216771276055,neural_small
+2022,Licorice Pizza,tt11271038,0,0.04381326633989682,neural_small
+2022,Don't Look Up,tt11286314,0,0.06838589765866528,neural_small
+2022,Dune,tt1160419,0,0.13987060443985233,neural_small
+2022,Belfast,tt12789558,0,0.08958273229578673,neural_small
+2022,Drive My Car,tt14039582,0,0.04789641377354394,neural_small
+2022,West Side Story,tt3581652,0,0.04789256070889221,neural_small
+2022,Nightmare Alley,tt7740496,0,0.028445616636032706,neural_small
+2022,King Richard,tt9620288,0,0.1207214957513829,neural_small
+2023,All Quiet on the Western Front,tt1016150,0,0.05251174177932778,neural_small
+2023,The Banshees of Inisherin,tt11813216,0,0.23257666439088467,neural_small
+2023,Women Talking,tt13669038,0,0.03176426011435413,neural_small
+2023,The Fabelmans,tt14208870,0,0.07941303670746101,neural_small
+2023,Tár,tt14444726,0,0.12599197578696814,neural_small
+2023,Avatar: The Way of Water,tt1630029,0,0.027982151192743755,neural_small
+2023,Top Gun: Maverick,tt1745960,0,0.07666930759692181,neural_small
+2023,Elvis,tt3704428,0,0.06753479556881925,neural_small
+2023,Everything Everywhere All at Once,tt6710474,1,0.2631043171279656,neural_small
+2023,Triangle of Sadness,tt7322224,0,0.04245174973455374,neural_small
+2024,Past Lives,tt13238346,0,0.026427240307628958,neural_small
+2024,Poor Things,tt14230458,0,0.2098467631724117,neural_small
+2024,The Holdovers,tt14849194,0,0.08333794137665247,neural_small
+2024,Barbie,tt1517268,0,0.054975057516325435,neural_small
+2024,Oppenheimer,tt15398776,1,0.26404333169831246,neural_small
+2024,Anatomy of a Fall,tt17009710,0,0.10261705287654743,neural_small
+2024,American Fiction,tt23561236,0,0.04101155917242624,neural_small
+2024,Maestro,tt5535276,0,0.04963112666314313,neural_small
+2024,Killers of the Flower Moon,tt5537002,0,0.12572240020101427,neural_small
+2024,The Zone of Interest,tt7160372,0,0.04238752701553801,neural_small
+2025,A Complete Unknown,tt11563598,0,0.0918168600463459,neural_small
+2025,Wicked,tt1262426,0,0.08207357863074374,neural_small
+2025,I'm Still Here,tt14961016,0,0.02116145444991901,neural_small
+2025,Dune: Part Two,tt15239678,0,0.021648938608218156,neural_small
+2025,The Substance,tt17526714,0,0.04532869638138412,neural_small
+2025,Conclave,tt20215234,0,0.11327756575931507,neural_small
+2025,Emilia Pérez,tt20221436,0,0.24750946712088545,neural_small
+2025,Nickel Boys,tt23055660,0,0.023697351594232686,neural_small
+2025,Anora,tt28607951,1,0.13133501384149385,neural_small
+2025,The Brutalist,tt8999762,0,0.22215107356746203,neural_small
+2026,Bugonia,tt12300742,0,0.02467914110054749,neural_small
+2026,Frankenstein,tt1312221,0,0.03754031939609613,neural_small
+2026,Hamnet,tt14905854,0,0.051851336441533204,neural_small
+2026,F1,tt16311594,0,0.025926275641454746,neural_small
+2026,Sentimental Value,tt27714581,0,0.19447052164451262,neural_small
+2026,The Secret Agent,tt27847051,0,0.01805243357361097,neural_small
+2026,Train Dreams,tt29768334,0,0.02194019411213127,neural_small
+2026,One Battle after Another,tt30144839,1,0.2417832340617104,neural_small
+2026,Sinners,tt31193180,0,0.2548617415461775,neural_small
+2026,Marty Supreme,tt32916440,0,0.1288948024822259,neural_small

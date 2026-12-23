@@ -1,0 +1,1 @@
+{"framework":null,"buildCommand":"npm run build && node build_static.cjs","outputDirectory":"site-build","rewrites":[{"source":"/api/research","destination":"/api/research.json"},{"source":"/api/pga-audit","destination":"/api/pga-audit.json"}]}

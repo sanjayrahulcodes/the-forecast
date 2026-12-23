@@ -1,0 +1,11 @@
+﻿# Data dictionary
+## `research/nominees.csv`
+Unit: one Academy Best Picture nominee and ceremony year, 1997-2026. Derived from the local DLu `oscars.csv` snapshot, a secondary compilation of Academy records. `year` is ceremony number + 1928; `Film` is the source title and `FilmId` its film identifier.
+`Winner` is the raw source label; `winner` is the binary outcome (1 winner, 0 otherwise). It is used for training past ceremonies and evaluation, never as a predictor for the held-out ceremony.
+`nominations` counts distinct source nomination entries for that film and year after deduplication by year, FilmId, canonical category, nominees and detail. `directing`, `editing`, `writing` and `acting` count matching nomination entries, not Oscar wins. Categories remain in the raw `oscars.csv` snapshot.
+`ceremony_date` and `ceremony_date_source` are populated for 2021-2026 from sources/academy/ceremony_dates.csv; earlier years are blank. `feature_available_date` is blank throughout. `date_status` distinguishes checked ceremony days from unverified nomination availability. `pga`, `dga`, `sag`, `bafta`, `critics_choice` and `golden_globes` are null because their identity, timing and outcomes have not been validated. Null is not a loss or a zero.
+## Forecast and experiment outputs
+`forecast_2027.csv` is the early Globe contender pool: `film`, `imdb`, uncalibrated `model_score`, `total` and category nomination counts. These scores do not sum to one and are not chances of winning.
+`heldout_probabilities.csv` contains year, title, ID, outcome, model and within-slate probability. `heldout_years.csv` records top pick, actual, winner rank and per-year scores. `comparison.csv` averages those scores; `calibration.csv` groups nominee probabilities into bins. `metadata.json` records the L2 selection, test period, bootstrap interval and source hash.
+Sources: https://github.com/DLu/oscar_data; https://github.com/fluzao/film-awards-db. Authoritative cross-check: https://www.oscars.org/oscars/ceremonies and https://goldenglobes.com/nominations/2027. Held-out winners and ceremony days for 2021-2026 were checked against Academy pages. The 2026 nominee titles and aggregate feature counts were also compared to a saved Academy page. Earlier features, identities and availability dates, and precursor timing remain open work.
+

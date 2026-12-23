@@ -1,0 +1,40 @@
+{
+  "validation_log_loss": {
+    "0.1": 2.2843286702207766,
+    "1.0": 1.9291197821741028,
+    "10.0": 1.7449494369790606
+  },
+  "penalty": 10.0,
+  "test_years": [
+    2021,
+    2026
+  ],
+  "bootstrap_top1_95": [
+    0.16666666666666666,
+    0.8333333333333334
+  ],
+  "source_sha256": "3b1d39eedad7303468b83323f51bd1069289a2710ff9873efc4b4298ae1bba78",
+  "ceremony_dates_sha256": "70dc4fe7ff97b517e9f0add26511a434014e5031f52f1d0135e955a29630c6d2",
+  "neural_comparison": {
+    "architecture": [
+      5,
+      4,
+      1
+    ],
+    "activation": "tanh",
+    "output": "per-ballot softmax",
+    "trainable_parameters": 28,
+    "seed": 42,
+    "validation_log_loss": {
+      "0.1": 4.529145662913686,
+      "1.0": 2.0013607129762305,
+      "10.0": 1.8248908156244297
+    },
+    "penalty": 10.0,
+    "test_years": [
+      2021,
+      2026
+    ],
+    "note": "Exploratory benchmark added after existing held-out results were known. Architecture fixed; penalty selected using 2011-2020 only. Not a fresh blind test."
+  }
+}

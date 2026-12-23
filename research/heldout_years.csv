@@ -1,0 +1,55 @@
+year,pick,actual,rank,top1,top3,log_loss,brier,model
+2021,The Father,Nomadland,7,0,0,2.0794415416798357,0.875,uniform
+2022,The Power of the Dog,CODA,2,0,1,2.3025850929940455,0.9000000000000001,uniform
+2023,All Quiet on the Western Front,Everything Everywhere All at Once,9,0,0,2.3025850929940455,0.9000000000000001,uniform
+2024,Past Lives,Oppenheimer,5,0,0,2.3025850929940455,0.9000000000000001,uniform
+2025,A Complete Unknown,Anora,9,0,0,2.3025850929940455,0.9000000000000001,uniform
+2026,Bugonia,One Battle after Another,8,0,0,2.3025850929940455,0.9000000000000001,uniform
+2021,Mank,Nomadland,6,0,0,2.224017835915796,0.9312788507550871,nomination_count
+2022,The Power of the Dog,CODA,9,0,0,3.2025168122824037,1.0812585108641632,nomination_count
+2023,Everything Everywhere All at Once,Everything Everywhere All at Once,1,1,1,1.5474928337519254,0.701681546036478,nomination_count
+2024,Oppenheimer,Oppenheimer,1,1,1,1.2945475963994157,0.6063302578545012,nomination_count
+2025,Emilia Pérez,Anora,6,0,0,2.793764451005516,1.037136322650566,nomination_count
+2026,Sinners,One Battle after Another,2,0,1,1.6339162190491336,0.8117194934673888,nomination_count
+2021,Nomadland,Nomadland,1,1,1,1.6995863996931582,0.7742102209539057,academy_multi
+2022,The Power of the Dog,CODA,9,0,0,4.046813678931232,1.3331095958775492,academy_multi
+2023,Everything Everywhere All at Once,Everything Everywhere All at Once,1,1,1,1.0329672894908217,0.5165965204170386,academy_multi
+2024,Oppenheimer,Oppenheimer,1,1,1,1.0013878003806047,0.48128404505245187,academy_multi
+2025,Emilia Pérez,Anora,3,0,1,2.1250641808541317,0.9648226265183939,academy_multi
+2026,Sinners,One Battle after Another,2,0,1,1.2215257820834564,0.6550304126419416,academy_multi
+2021,Promising Young Woman,Nomadland,2,0,1,1.5851403542106772,0.7435205735176508,without_nominations
+2022,The Power of the Dog,CODA,9,0,0,3.5476226150742507,1.2133686675498527,without_nominations
+2023,The Banshees of Inisherin,Everything Everywhere All at Once,2,0,1,1.1987424052132871,0.6107730198038267,without_nominations
+2024,Oppenheimer,Oppenheimer,1,1,1,1.3297398960394142,0.6339402172342878,without_nominations
+2025,The Brutalist,Anora,3,0,1,1.6163481693599486,0.7780770478243331,without_nominations
+2026,Sentimental Value,One Battle after Another,2,0,1,1.2765947319075446,0.6570237926790776,without_nominations
+2021,The Father,Nomadland,4,0,0,1.9126120604819858,0.849138888221619,without_directing
+2022,The Power of the Dog,CODA,7,0,0,3.8877775516986284,1.2854711342190963,without_directing
+2023,Everything Everywhere All at Once,Everything Everywhere All at Once,1,1,1,1.0546038403254174,0.5193655833538251,without_directing
+2024,Oppenheimer,Oppenheimer,1,1,1,1.017962702658739,0.4832901535920739,without_directing
+2025,Emilia Pérez,Anora,4,0,0,2.292219460863767,0.9915175461147071,without_directing
+2026,Sinners,One Battle after Another,2,0,1,1.2234623723249287,0.6593290418443226,without_directing
+2021,Mank,Nomadland,3,0,1,1.986060399916774,0.8605680012955937,without_editing
+2022,The Power of the Dog,CODA,9,0,0,3.504191541747561,1.209305357674496,without_editing
+2023,Everything Everywhere All at Once,Everything Everywhere All at Once,1,1,1,1.1585715556460912,0.5565978222209992,without_editing
+2024,Oppenheimer,Oppenheimer,1,1,1,1.055321222942852,0.4954164802501366,without_editing
+2025,Emilia Pérez,Anora,4,0,0,2.4445658699948725,1.0149619758844584,without_editing
+2026,Sinners,One Battle after Another,2,0,1,1.3266798892462486,0.7014401101415565,without_editing
+2021,Nomadland,Nomadland,1,1,1,1.7715784725232466,0.7961529208547499,without_writing
+2022,The Power of the Dog,CODA,9,0,0,4.114058790702595,1.3366062690963931,without_writing
+2023,Everything Everywhere All at Once,Everything Everywhere All at Once,1,1,1,1.0516482319260185,0.5247811488298884,without_writing
+2024,Oppenheimer,Oppenheimer,1,1,1,1.0809579621195935,0.5278991723170471,without_writing
+2025,Emilia Pérez,Anora,4,0,0,2.1844570212620185,0.9600731340037271,without_writing
+2026,Sinners,One Battle after Another,2,0,1,1.2080662414061,0.6418791245230829,without_writing
+2021,Nomadland,Nomadland,1,1,1,1.5684966965581517,0.7284025265440011,without_acting
+2022,The Power of the Dog,CODA,9,0,0,3.8145765229941753,1.1975321276236033,without_acting
+2023,Everything Everywhere All at Once,Everything Everywhere All at Once,1,1,1,1.2414748608992134,0.5959511087783641,without_acting
+2024,Oppenheimer,Oppenheimer,1,1,1,1.097628142510719,0.5345090860185686,without_acting
+2025,Emilia Pérez,Anora,3,0,1,2.1487258921205963,0.9801777594323045,without_acting
+2026,Sinners,One Battle after Another,2,0,1,1.435774666702077,0.7528331596611426,without_acting
+2021,Nomadland,Nomadland,1,1,1,1.762168615590733,0.7906554843959027,neural_small
+2022,The Power of the Dog,CODA,9,0,0,3.285759287559821,1.122091408983763,neural_small
+2023,Everything Everywhere All at Once,Everything Everywhere All at Once,1,1,1,1.3352046823743287,0.63607829504256,neural_small
+2024,Oppenheimer,Oppenheimer,1,1,1,1.331642054083652,0.6286120307032286,neural_small
+2025,Emilia Pérez,Anora,3,0,1,2.0300038626867627,0.8967218478672963,neural_small
+2026,Sinners,One Battle after Another,2,0,1,1.4197136812463378,0.7004661562703295,neural_small
