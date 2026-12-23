@@ -21,6 +21,27 @@ Training uses the 1997–2026 historical nominee data, with walk-forward validat
 
 The web app includes historical results, a real-time inference lab using fitted 2026 model weights, model comparison, calibration, sensitivity and methodology. It does not claim calibrated chances before the official nominee ballot. Precursor-award value is an open research question; no unverified precursor is used as a model input.
 
+## Run the model from the release ZIP
+
+Extract the ZIP and open a terminal in its project folder. Python 3.11+ is sufficient for replaying the saved conditional logistic model; no packages or API keys are needed.
+
+```sh
+python run_model.py --year 2024
+python run_model.py --year 2022
+```
+
+On Windows, use `py` in place of `python` if necessary. Choose a ceremony from 2021–2026. The script computes the weighted scores, ballot softmax, and ranking from saved fitted weights before revealing the winner. 
+
+To refit either model on the included **prepared nominee dataset** (using only years preceding the chosen ceremony, with previously selected regularization):
+
+```sh
+python -m pip install -r requirements.txt
+python run_model.py --year 2026 --refit
+python run_model.py --year 2026 --refit --model neural
+```
+
+This reproduces model fitting from the published feature table, not raw-source reconstruction or a fresh hyperparameter search. See the Reproduction section for those steps. The 2027 official ballot is not yet available.
+
 ## Run the demo
 - Node.js and npm: npm ci; npm run build; npm start.
 - Visit http://127.0.0.1:3000. The saved research outputs are provided, so training data and API keys aren't needed to browse the demo.
